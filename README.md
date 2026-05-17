@@ -1,6 +1,8 @@
 # CS-4455-Final-Game
 Final Game: Saturday Detention by Valentina Garcia, Aaron Hung, Ryan Seo, Karsten Richardson, Lekhya Adari
 
+Video Trailer: https://gatech.box.com/shared/static/t0fn2n63jxxu4xsy82xcbk59bawidfhl.mp4
+
 Assets Used: 
 -https://assetstore.unity.com/packages/3d/props/interior/qa-books-115415
 -https://assetstore.unity.com/packages/3d/environments/school-assets-146253
