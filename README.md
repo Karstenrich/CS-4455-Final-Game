@@ -12,8 +12,8 @@ https://assetstore.unity.com/packages/3d/characters/humanoids/3d-characters-zomb
 
 Assets Used with Scripts:
 Request to use these assets. For the first one listed, we only used the model's material/skin. Not the actual model or any code. For the second one listen, we used the model's model and animation, but created a completely new movement script called PlayerController.cs.
--https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/character-pack-zombie-sample-131604 (skin only)
--https://assetstore.unity.com/packages/3d/characters/humanoids/character-pack-free-sample-79870
+https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/character-pack-zombie-sample-131604 (skin only)
+https://assetstore.unity.com/packages/3d/characters/humanoids/character-pack-free-sample-79870
 
 How To Play:
 ROOM 0 (Tutorial):
