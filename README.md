@@ -4,6 +4,7 @@ Final Game: Saturday Detention by Valentina Garcia, Aaron Hung, Ryan Seo, Karste
 Video Trailer: https://gatech.box.com/shared/static/t0fn2n63jxxu4xsy82xcbk59bawidfhl.mp4
 
 Assets Used:
+
 https://assetstore.unity.com/packages/3d/props/interior/qa-books-115415
 https://assetstore.unity.com/packages/3d/environments/school-assets-146253
 https://assetstore.unity.com/packages/3d/environments/chemistry-lab-items-pack-220212
@@ -11,7 +12,9 @@ https://assetstore.unity.com/packages/3d/environments/morgue-room-pbr-65817 (bra
 https://assetstore.unity.com/packages/3d/characters/humanoids/3d-characters-zombie-city-streets-lowpoly-pack-lite-277409 (zombie)
 
 Assets Used with Scripts:
+
 Request to use these assets. For the first one listed, we only used the model's material/skin. Not the actual model or any code. For the second one listen, we used the model's model and animation, but created a completely new movement script called PlayerController.cs.
+
 https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/character-pack-zombie-sample-131604 (skin only)
 https://assetstore.unity.com/packages/3d/characters/humanoids/character-pack-free-sample-79870
 
